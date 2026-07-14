@@ -1,0 +1,181 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef8f0;
+}
+
+header{
+background:#2e7d32;
+padding:15px;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=1600");
+background-size:cover;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.hero-content{
+text-align:center;
+color:white;
+animation:fade 2s;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px;
+}
+
+button{
+padding:12px 30px;
+border:none;
+background:#4caf50;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1b5e20;
+}
+
+.about,
+.stats,
+.contact,
+#services,
+#gallery{
+padding:70px 10%;
+text-align:center;
+}
+
+.cards{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+width:250px;
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#dcedc8;
+}
+
+.gallery{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.gallery img{
+width:300px;
+border-radius:15px;
+transition:.5s;
+}
+
+.gallery img:hover{
+transform:scale(1.08);
+}
+
+.contact input,
+.contact textarea{
+width:80%;
+padding:15px;
+margin:10px;
+border-radius:10px;
+border:1px solid #ccc;
+}
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.gallery img{
+width:90%;
+}
+
+}
